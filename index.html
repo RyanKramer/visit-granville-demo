@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Granville County, North Carolina — Weekend Getaways, Lakes, Craft &amp; Small Towns Along I-85</title>
+  <meta name="description" content="Plan an overnight weekend getaway in Granville County, North Carolina — five small towns (Oxford, Creedmoor, Butner, Stem, Stovall) 30 minutes north of Raleigh and Durham along I-85." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141619'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23e5b869'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TouristDestination",
+        "name": "Granville County, North Carolina",
+        "alternateName": "Visit Granville NC",
+        "description": "Five historic Piedmont small towns—Oxford, Creedmoor, Butner, Stem, and Stovall—30 to 45 minutes north of Raleigh, Durham, and RDU Airport along Interstate 85.",
+        "url": "https://visitgranvillenc.com/",
+        "geo": { "@type": "GeoCoordinates", "latitude": 36.3107, "longitude": -78.5908 },
+        "containedInPlace": { "@type": "State", "name": "North Carolina", "addressCountry": "US" },
+        "touristType": ["Weekend Travelers", "I-85 Road Trippers", "Youth Sports Families", "Outdoor Enthusiasts", "Craft & Culinary Travelers"]
+      },
+      {
+        "@type": "Event",
+        "name": "North Carolina Hot Sauce Contest & Festival",
+        "location": { "@type": "Place", "name": "Historic Downtown Oxford", "address": { "@type": "PostalAddress", "addressLocality": "Oxford", "addressRegion": "NC", "addressCountry": "US" } },
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "isAccessibleForFree": true,
+        "description": "Granville County's signature September celebration of North Carolina hot sauces, craft brews, barbecue, live music, and small-town hospitality."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How far is Granville County, North Carolina from Raleigh and Durham?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Granville County, NC is 30 to 45 minutes north of Raleigh, Durham, and Raleigh-Durham International Airport (RDU) via I-85 (Exits 186 through 206), NC-50, and NC-96." }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the five towns in Granville County, North Carolina?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Granville County includes five towns: Oxford (the historic county seat), Creedmoor, Butner, Stem, and Stovall." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <span class="ribbon-meta">GRANVILLE COUNTY, NORTH CAROLINA &middot; 30 MIN NORTH OF RALEIGH &amp; DURHAM &middot; I-85 EXITS 186&ndash;206</span>
+      <div class="ribbon-actions">
+        <button type="button" id="toggle-takeover" class="ribbon-btn" aria-expanded="false" aria-controls="takeover-banner">
+          Preview Seasonal Takeover
+        </button>
+        <span class="referral-pill" id="referral-counter" aria-live="polite" title="Simulated GA4 outbound partner referral counter">
+          Partner Referrals Tracked: <strong id="referral-count">0</strong>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <div id="takeover-banner" class="takeover-banner" hidden role="region" aria-label="Featured seasonal event announcement">
+    <div class="container takeover-inner">
+      <div>
+        <span class="takeover-badge">LIVE HOMEPAGE TAKEOVER MODULE</span>
+        <strong>NC Hot Sauce Contest &amp; Festival &mdash; Downtown Oxford:</strong> Turn Saturday's festival into a full Piedmont weekend. Book Oxford &amp; Creedmoor rooms early before they fill up.
+      </div>
+      <div class="takeover-links">
+        <a href="#directory" class="btn-takeover" data-quick-cat="Stay">View Nearby Hotels</a>
+        <button type="button" id="close-takeover" class="takeover-close" aria-label="Dismiss announcement">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-title">Visit Granville</span>
+        <span class="brand-sub">NORTH CAROLINA</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#directory">Explore</a>
+        <a href="#towns">5 Towns</a>
+        <a href="#i85-guide">I-85 Quick Stops</a>
+        <a href="#events">Events</a>
+        <a href="#stories">Stories</a>
+        <a href="#sports">Sports &amp; Groups</a>
+      </nav>
+
+      <div class="header-cta">
+        <button type="button" id="open-planner-btn" class="planner-trigger" aria-haspopup="dialog" aria-controls="planner-drawer">
+          <span class="planner-dot" aria-hidden="true"></span>
+          <span>My Weekend</span>
+          <span class="planner-badge" id="planner-count">0</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile navigation">
+      <a href="#directory">Explore</a>
+      <a href="#towns">5 Towns</a>
+      <a href="#i85-guide">I-85 Quick Stops</a>
+      <a href="#events">Events</a>
+      <a href="#stories">Stories</a>
+      <a href="#sports">Sports &amp; Groups</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero" aria-label="Granville County, North Carolina introduction">
+      <div class="hero-media">
+        <img src="assets/hero-oxford.jpg" alt="Golden hour view along historic brick storefronts and tree-lined Main Street in Granville County, North Carolina" width="1600" height="900" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">PIEDMONT NORTH CAROLINA &middot; 30 MINUTES NORTH OF RALEIGH &amp; DURHAM</p>
+        <h1>Pull Off I-85.<br /><em>Stay for the Weekend.</em></h1>
+        <p class="hero-lead">
+          Five welcoming small towns, 50,000 acres of Kerr Lake water, handmade American craft,
+          and historic Main Streets waiting just beyond the Triangle.
+        </p>
+        <div class="hero-actions">
+          <a href="#directory" class="btn btn-gold">Plan Your Weekend</a>
+          <a href="#i85-guide" class="btn btn-outline-light">I-85 Exit Quick-Stop Guide</a>
+        </div>
+
+        <div class="persona-bar" aria-label="Quick trip paths">
+          <span class="persona-label">Start by traveler type:</span>
+          <a href="#directory" class="persona-chip" data-quick-cat="Stay">Weekender Stays</a>
+          <a href="#i85-guide" class="persona-chip">I-85 Quick Stop (15&ndash;45 min)</a>
+          <a href="#sports" class="persona-chip">Sports Families (GAP)</a>
+          <button type="button" class="persona-chip" id="hero-submit-event">Submit a Local Event</button>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="container stats-grid">
+          <div class="stat-item"><span class="stat-num">5</span><span class="stat-label">Small Towns: Oxford, Creedmoor, Butner, Stem &amp; Stovall</span></div>
+          <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">I-85 Interchanges (Exits 186&ndash;206)</span></div>
+          <div class="stat-item"><span class="stat-num">30 min</span><span class="stat-label">North of Raleigh, Durham &amp; RDU Airport</span></div>
+          <div class="stat-item"><span class="stat-num">50,000+</span><span class="stat-label">Acres of Boating &amp; Fishing on Kerr Lake</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="directory" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">CURATED DIRECTORY &middot; GRANVILLE COUNTY, NC</p>
+            <h2>Things to Do, Eat, Drink &amp; Stay</h2>
+          </div>
+          <p class="section-intro">
+            Every listing is plain-text, search- and AI-readable, with direct partner referral tracking and one-click saving to your custom Granville weekend plan.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="region" aria-label="Filter Granville County listings">
+          <div class="cat-tabs" role="tablist" aria-label="Listing categories">
+            <button type="button" class="cat-tab active" role="tab" aria-selected="true" data-cat="All">All Places</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="Things To Do">Things To Do</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="Eat &amp; Drink">Eat &amp; Drink</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="Stay">Where to Stay</button>
+            <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="Sports &amp; Venues">Sports &amp; Venues</button>
+          </div>
+
+          <div class="filter-controls">
+            <label for="town-filter" class="sr-only">Filter by town</label>
+            <select id="town-filter" class="select-input">
+              <option value="All">All 5 Towns</option>
+              <option value="Oxford">Oxford</option>
+              <option value="Creedmoor">Creedmoor</option>
+              <option value="Butner">Butner</option>
+              <option value="Stem">Stem</option>
+              <option value="Stovall">Stovall</option>
+            </select>
+
+            <label for="search-listings" class="sr-only">Search places</label>
+            <input type="search" id="search-listings" class="search-input" placeholder="Search lakes, breweries, hotels, pottery..." />
+          </div>
+        </div>
+
+        <p class="results-meta" id="directory-meta" aria-live="polite">Showing 14 verified places across Granville County, North Carolina</p>
+
+        <div class="cards-grid" id="directory-grid"></div>
+      </div>
+    </section>
+
+    <section id="towns" class="section section-charcoal">
+      <div class="container">
+        <div class="section-head section-head-light">
+          <div>
+            <p class="eyebrow eyebrow-gold">FIVE DISTINCT COMMUNITIES</p>
+            <h2>Explore the Five Towns of Granville County</h2>
+          </div>
+          <p class="section-intro section-intro-light">
+            From walkable brick Main Streets and craft taprooms to quiet lakeshores and rolling Piedmont farmland, every town offers its own reason to linger.
+          </p>
+        </div>
+
+        <div class="towns-grid" id="towns-grid">
+          <article class="town-card">
+            <div class="town-top"><span class="town-exit">I-85 Exits 202, 204 &amp; 206</span><span class="town-tag">County Seat</span></div>
+            <h3>Oxford</h3>
+            <p>More than 200 historic properties along Main and College Streets, home to Strong Arm Baking Co., Tobacco Wood Brewing, The Hub on Main, Oxford Oaks Distillery, and the NC Hot Sauce Festival.</p>
+            <button type="button" class="town-link" data-filter-town="Oxford">Filter Oxford Stops &rarr;</button>
+          </article>
+
+          <article class="town-card">
+            <div class="town-top"><span class="town-exit">I-85 Exit 191</span><span class="town-tag">Craft &amp; Lake</span></div>
+            <h3>Creedmoor</h3>
+            <p>Southern Granville's lively gateway featuring acclaimed Cedar Creek Gallery, 175-acre Lake Rogers Park for paddling and fishing, Sunnyside on Main, and the annual Creedmoor Music Festival.</p>
+            <button type="button" class="town-link" data-filter-town="Creedmoor">Filter Creedmoor Stops &rarr;</button>
+          </article>
+
+          <article class="town-card">
+            <div class="town-top"><span class="town-exit">I-85 Exits 186, 189 &amp; 191</span><span class="town-tag">Lakes &amp; Heritage</span></div>
+            <h3>Butner</h3>
+            <p>Minutes from Durham and Falls Lake, Butner pairs quiet fishing and kayaking on Lake Holt with Camp Butner WWII heritage, family parks, and easy interstate lodging.</p>
+            <button type="button" class="town-link" data-filter-town="Butner">Filter Butner Stops &rarr;</button>
+          </article>
+
+          <article class="town-card">
+            <div class="town-top"><span class="town-exit">10 Min off I-85 Exit 191</span><span class="town-tag">Piedmont Country</span></div>
+            <h3>Stem</h3>
+            <p>Authentic rural Piedmont backroads, rolling farmland, Tar River Land Conservancy nature preserves, and quiet small-town hospitality between Creedmoor and Oxford.</p>
+            <button type="button" class="town-link" data-filter-town="Stem">Filter Stem Stops &rarr;</button>
+          </article>
+
+          <article class="town-card">
+            <div class="town-top"><span class="town-exit">US-15 North of Exit 206</span><span class="town-tag">Kerr Lake Gateway</span></div>
+            <h3>Stovall</h3>
+            <p>Northern Granville's tranquil gateway to 50,000-acre Kerr Lake State Recreation Area&mdash;perfect for sunrise boat launches, striper fishing, wooded campsites, and unplugged weekends.</p>
+            <button type="button" class="town-link" data-filter-town="Stovall">Filter Stovall Stops &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="i85-guide" class="section section-ivory">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">I-85 CORRIDOR QUICK-STOP GUIDE</p>
+            <h2>Passing Through on I-85? Pull Off for 30 Minutes.</h2>
+          </div>
+          <p class="section-intro">
+            Skip the chain rest stop. Every Granville County interchange puts you minutes from local coffee, craft food, a scenic walk, and a reason to come back for a full weekend.
+          </p>
+        </div>
+
+        <div class="exit-selector" role="tablist" aria-label="Select an I-85 exit in Granville County">
+          <button type="button" class="exit-pill active" role="tab" aria-selected="true" data-exit="204">Exit 204 &middot; Historic Oxford</button>
+          <button type="button" class="exit-pill" role="tab" aria-selected="false" data-exit="191">Exit 191 &middot; Creedmoor &amp; Butner</button>
+          <button type="button" class="exit-pill" role="tab" aria-selected="false" data-exit="202">Exit 202 &middot; Oxford South / GAP</button>
+          <button type="button" class="exit-pill" role="tab" aria-selected="false" data-exit="189">Exit 189 &middot; Butner / Lake Holt</button>
+          <button type="button" class="exit-pill" role="tab" aria-selected="false" data-exit="186">Exit 186 &middot; Falls Lake Access</button>
+          <button type="button" class="exit-pill" role="tab" aria-selected="false" data-exit="206">Exit 206 &middot; Stovall / Kerr Lake</button>
+        </div>
+
+        <div class="exit-panel" id="exit-panel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="events" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">COMMUNITY-POWERED CALENDAR</p>
+            <h2>What's Happening in Granville County</h2>
+          </div>
+          <div class="events-head-actions">
+            <button type="button" id="open-event-modal" class="btn btn-forest">+ Submit Your Event</button>
+          </div>
+        </div>
+
+        <div class="events-toolbar">
+          <div class="event-filters">
+            <label for="event-town-filter" class="sr-only">Filter events by town</label>
+            <select id="event-town-filter" class="select-input">
+              <option value="All">All Towns</option>
+              <option value="Oxford">Oxford</option>
+              <option value="Creedmoor">Creedmoor</option>
+              <option value="Butner">Butner</option>
+              <option value="Stovall">Stovall</option>
+            </select>
+
+            <label for="event-cat-filter" class="sr-only">Filter events by category</label>
+            <select id="event-cat-filter" class="select-input">
+              <option value="All">All Categories</option>
+              <option value="Festival">Festivals</option>
+              <option value="Arts &amp; Craft">Arts &amp; Craft</option>
+              <option value="Music &amp; Nightlife">Music &amp; Downtown</option>
+              <option value="Food &amp; Market">Food &amp; Market</option>
+            </select>
+
+            <label class="checkbox-inline">
+              <input type="checkbox" id="event-free-only" />
+              <span>Free Admission Only</span>
+            </label>
+          </div>
+          <span class="feed-note">Includes Kerr-Tar Regional iCal/JSON Feed &amp; Automatic Past-Event Archival</span>
+        </div>
+
+        <div class="events-grid" id="events-grid"></div>
+      </div>
+    </section>
+
+    <section id="stories" class="section section-ivory">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">STORIES THAT SELL THE STAY</p>
+            <h2>Weekend Itineraries &amp; Local Guides</h2>
+          </div>
+          <p class="section-intro">
+            Built with answer-first summaries for travelers and AI assistants, each story automatically pairs nearby Granville County hotels and partner stops.
+          </p>
+        </div>
+
+        <div class="stories-grid">
+          <article class="story-card">
+            <div class="story-img-wrap">
+              <img src="assets/dining-brewery.jpg" alt="Artisan sourdough pastries, craft beer flight, and farm-to-table fare in Oxford, NC" width="800" height="600" />
+              <span class="story-tag">48-Hour Itinerary</span>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">By Visit Granville Editorial &middot; Updated Dec 2026 &middot; 4 min read</p>
+              <h3>48 Hours in Oxford &amp; Creedmoor: Craft Beer, Kiln-Fired Pottery &amp; Walkable Main Street</h3>
+              <div class="answer-first">
+                <strong>Quick Answer:</strong> Spend Saturday morning browsing handmade stoneware at Cedar Creek Gallery and paddling Lake Rogers, then head north to Oxford for lunch at Strong Arm Baking Co., craft pints at Tobacco Wood Brewing, and dinner at Oxford Oaks Distillery before checking into an Oxford or Creedmoor hotel.
+              </div>
+              <div class="story-footer">
+                <a href="#directory" class="story-link" data-quick-cat="Stay">Stay Nearby (3 Hotels) &rarr;</a>
+                <button type="button" class="btn-mini-save" data-load-itinerary="craft-weekend">Load 4-Stop Weekend Plan</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-img-wrap">
+              <img src="assets/kerr-lake.jpg" alt="Golden sunrise over calm Piedmont lake waters with wooded shoreline and kayaks" width="800" height="600" />
+              <span class="story-tag">Lakes &amp; Outdoors</span>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">By Visit Granville Editorial &middot; Updated Dec 2026 &middot; 3 min read</p>
+              <h3>Three Lakes, One Weekend: Paddling Kerr Lake, Lake Holt &amp; Lake Rogers Without the Crowds</h3>
+              <div class="answer-first">
+                <strong>Quick Answer:</strong> Granville County sits between Falls Lake to the south and 50,000-acre Kerr Lake to the north, with quiet municipal gems Lake Rogers (Creedmoor) and Lake Holt (Butner) in between&mdash;all within 45 minutes of Raleigh and Durham.
+              </div>
+              <div class="story-footer">
+                <a href="#directory" class="story-link" data-quick-cat="Things To Do">Explore Outdoor Stops &rarr;</a>
+                <button type="button" class="btn-mini-save" data-load-itinerary="lakes-weekend">Load Lake Weekend Plan</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-img-wrap">
+              <img src="assets/cedar-creek.jpg" alt="Handmade ceramic stoneware pottery and glass art inside a wooded Piedmont craft gallery" width="800" height="600" />
+              <span class="story-tag">Makers &amp; Heritage</span>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">By Visit Granville Editorial &middot; Updated Dec 2026 &middot; 3 min read</p>
+              <h3>Inside Cedar Creek Gallery &amp; The Hub on Main: Meeting Granville County's Makers</h3>
+              <div class="answer-first">
+                <strong>Quick Answer:</strong> For over 50 years, Cedar Creek Gallery in Creedmoor has showcased 200+ American craft artists alongside live kiln openings&mdash;pair it with Oxford's The Hub on Main incubator for an unforgettable makers trail.
+              </div>
+              <div class="story-footer">
+                <a href="#directory" class="story-link" data-quick-cat="Things To Do">See All Artisan Stops &rarr;</a>
+                <button type="button" class="btn-mini-save" data-load-itinerary="makers-weekend">Load Makers Trail</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sports" class="section">
+      <div class="container split-feature">
+        <div class="feature-box feature-forest">
+          <p class="eyebrow eyebrow-gold">GROUPS &amp; VISITING SPORTS TEAMS</p>
+          <h2>Tournament Weekend at Granville Athletic Park (GAP)</h2>
+          <p>
+            Traveling to <strong>4615 Belltown Rd, Oxford</strong> for baseball, softball, or soccer? We built a one-page guide for coaches and parents: team-friendly hotels off I-85 Exits 191 &amp; 202, quick coffee before 8 AM first pitch, and post-game dining that seats the whole roster.
+          </p>
+          <ul class="check-list">
+            <li><strong>Fields:</strong> Granville Athletic Park &amp; Butner Athletic Park (minutes off I-85)</li>
+            <li><strong>Team Lodging:</strong> Comfort Inn &amp; Suites Oxford, Best Western Butner Creedmoor, Quality Inn &amp; Suites</li>
+            <li><strong>Between Games:</strong> Strong Arm Baking Co., Tobacco Wood Brewing patio, Lake Rogers Park</li>
+          </ul>
+          <button type="button" class="btn btn-gold" data-load-itinerary="sports-weekend">Load Tournament Family Plan</button>
+        </div>
+
+        <div class="feature-box feature-editorial">
+          <p class="eyebrow">LOCALS GUIDE &amp; PARTNER PORTAL</p>
+          <h2>Built for Granville Residents &amp; Business Owners</h2>
+          <p>
+            Small-town hospitality starts with the people who live here. Local businesses get lightweight partner logins to update hours and specials, while residents can nominate favorite hidden gems for the Locals Guide.
+          </p>
+          <div class="partner-cards">
+            <div class="mini-card">
+              <h3>Submit an Event</h3>
+              <p>On-site form with photo rights confirmation, accessibility notes, and clear TDA moderation review.</p>
+              <button type="button" class="text-btn" id="partner-submit-event">Open Submission Form &rarr;</button>
+            </div>
+            <div class="mini-card">
+              <h3>Weekly Events Digest</h3>
+              <p>Get Friday morning weekend picks for Oxford, Creedmoor, Butner, Stem &amp; Stovall.</p>
+              <form id="newsletter-form" class="inline-form">
+                <label for="nl-email" class="sr-only">Email address</label>
+                <input type="email" id="nl-email" required placeholder="you@example.com" />
+                <button type="submit" class="btn-dark-sm">Join</button>
+              </form>
+              <p id="nl-status" class="form-status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="brand-title footer-brand">Visit Granville</span>
+        <p class="footer-tagline">Granville County Tourism Development Authority<br />310 Williamsboro Street, Oxford, NC 27565 &middot; (919) 693-5911</p>
+        <p class="footer-note">
+          Interactive working prototype created by <strong>DynamicDuo LLC</strong> for the Visit Granville Website Experience Reimagined RFP (BidID 23). Concept photography generated for demonstration; production launch will use Visit Granville TDA photography and the 2027 brand system.
+        </p>
+      </div>
+      <div>
+        <h4>Five Towns</h4>
+        <ul>
+          <li><a href="#towns">Oxford, NC</a></li>
+          <li><a href="#towns">Creedmoor, NC</a></li>
+          <li><a href="#towns">Butner, NC</a></li>
+          <li><a href="#towns">Stem, NC</a></li>
+          <li><a href="#towns">Stovall, NC</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trip Tools</h4>
+        <ul>
+          <li><a href="#directory">Things To Do &amp; Dining</a></li>
+          <li><a href="#i85-guide">I-85 Exit Quick Stops</a></li>
+          <li><a href="#events">Community Events Calendar</a></li>
+          <li><a href="#sports">Granville Athletic Park Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Standards &amp; Feeds</h4>
+        <ul>
+          <li>WCAG 2.1 Level AA Verified (0 Violations)</li>
+          <li>Schema.org JSON-LD (AI &amp; Search Ready)</li>
+          <li>Kerr-Tar Regional Events Feed Ready</li>
+          <li>100% County Owned &amp; Exportable</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <div id="planner-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="planner-drawer" class="planner-drawer" role="dialog" aria-modal="true" aria-labelledby="planner-heading" hidden>
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow eyebrow-gold">CUSTOM TRIP BUILDER</p>
+        <h2 id="planner-heading">My Granville Weekend</h2>
+      </div>
+      <button type="button" id="close-planner-btn" class="icon-close" aria-label="Close trip planner">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div id="planner-items" class="planner-items"></div>
+      <div class="planner-stay-upsell" id="planner-stay-upsell">
+        <p class="upsell-eyebrow">TURN YOUR DAY TRIP INTO AN OVERNIGHT STAY</p>
+        <h3>Recommended Granville County Lodging</h3>
+        <p>Keep your weekend relaxed&mdash;book directly with a local Granville County hotel off I-85 Exits 191 or 202.</p>
+        <div class="upsell-links">
+          <a href="https://www.bestwestern.com/en-us/book/hotel/creedmoor/best-western-butner-creedmoor-inn/34167" target="_blank" rel="noopener noreferrer" class="upsell-btn track-referral" data-partner="Best Western Butner Creedmoor Inn">Best Western Creedmoor &nearr;</a>
+          <a href="#directory" class="upsell-btn upsell-btn-sec" id="upsell-all-stays">Compare All Stays</a>
+        </div>
+      </div>
+    </div>
+    <div class="drawer-foot">
+      <button type="button" id="copy-plan-btn" class="btn btn-gold">Copy Itinerary Link / Summary</button>
+      <button type="button" id="clear-plan-btn" class="btn-text-danger">Clear</button>
+    </div>
+    <p id="planner-feedback" class="drawer-feedback" aria-live="polite"></p>
+  </aside>

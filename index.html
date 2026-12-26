@@ -499,3 +499,66 @@
     </div>
     <p id="planner-feedback" class="drawer-feedback" aria-live="polite"></p>
   </aside>
+  <div id="event-modal-backdrop" class="modal-backdrop" hidden></div>
+  <div id="event-modal" class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="event-modal-title" hidden>
+    <div class="modal-head">
+      <div>
+        <p class="eyebrow">COMMUNITY CALENDAR</p>
+        <h2 id="event-modal-title">Submit a Local Event</h2>
+      </div>
+      <button type="button" id="close-event-modal" class="icon-close" aria-label="Close event submission form">&times;</button>
+    </div>
+    <form id="event-submit-form" class="modal-form">
+      <div class="field">
+        <label for="ev-title">Event name</label>
+        <input id="ev-title" name="title" type="text" required />
+      </div>
+      <div class="form-row-2">
+        <div class="field">
+          <label for="ev-date">Date</label>
+          <input id="ev-date" name="date" type="date" required />
+        </div>
+        <div class="field">
+          <label for="ev-town">Town</label>
+          <select id="ev-town" name="town">
+            <option>Oxford</option>
+            <option>Creedmoor</option>
+            <option>Butner</option>
+            <option>Stem</option>
+            <option>Stovall</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row-2">
+        <div class="field">
+          <label for="ev-cat">Category</label>
+          <select id="ev-cat" name="category">
+            <option>Festival</option>
+            <option>Music</option>
+            <option>Food &amp; Drink</option>
+            <option>Sports</option>
+            <option>Arts &amp; Culture</option>
+            <option>Community</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="ev-cost">Cost</label>
+          <input id="ev-cost" name="cost" type="text" placeholder="Free" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="ev-venue">Venue</label>
+        <input id="ev-venue" name="venue" type="text" />
+      </div>
+      <div class="field">
+        <label for="ev-access">Accessibility notes</label>
+        <input id="ev-access" name="access" type="text" placeholder="Step-free entry, accessible parking..." />
+      </div>
+      <button type="submit" class="btn btn-forest">Submit Event for Review</button>
+      <p id="ev-submit-status" class="drawer-feedback" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -492,3 +492,34 @@ html, body { max-width: 100%; overflow-x: clip; }
   .stats-grid { grid-template-columns: 1fr 1fr; gap: 14px; padding: 16px; }
   .feature-box { padding: 22px; }
 }
+
+/* ==================== MOBILE HEADER / NAV POLISH ==================== */
+.split-feature > *, .feature-box { min-width: 0; max-width: 100%; }
+@media (max-width: 1024px) {
+  .split-feature { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .mobile-menu-btn {
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+  }
+  .mobile-menu-btn.is-open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .mobile-menu-btn.is-open span:nth-child(2) { opacity: 0; }
+  .mobile-menu-btn.is-open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+  .mobile-nav { padding: 8px 16px 14px; gap: 0; }
+  .mobile-nav a { padding: 12px 4px; min-height: 44px; display: flex; align-items: center; }
+  .header-cta { flex: 0 0 auto; }
+}
+@media (max-width: 360px) {
+  .feature-box { padding: 18px 16px; }
+  .brand-title { font-size: 1.1rem; }
+  .planner-trigger { padding: 7px 8px; }
+}
+@media (max-width: 760px) {
+  .partner-cards, .cards-grid, .events-grid, .stories-grid, .towns-grid, .exit-stops, .form-row-2 { grid-template-columns: minmax(0, 1fr); }
+  .partner-cards > *, .mini-card { min-width: 0; max-width: 100%; }
+  .inline-form { flex-wrap: wrap; }
+}

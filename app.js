@@ -565,12 +565,18 @@
     $("#toggle-takeover").setAttribute("aria-expanded", "false");
   });
 
-  $("#mobile-menu-btn").addEventListener("click", () => {
+  const setMobileMenu = (open) => {
     const nav = $("#mobile-nav");
-    const open = nav.hidden;
+    const btn = $("#mobile-menu-btn");
     nav.hidden = !open;
-    $("#mobile-menu-btn").setAttribute("aria-expanded", String(open));
+    btn.setAttribute("aria-expanded", String(open));
+    btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    btn.classList.toggle("is-open", open);
+  };
+  $("#mobile-menu-btn").addEventListener("click", () => {
+    setMobileMenu($("#mobile-nav").hidden);
   });
+  $$("#mobile-nav a").forEach((a) => a.addEventListener("click", () => setMobileMenu(false)));
 
   $("#open-planner-btn").addEventListener("click", openDrawer);
   $("#close-planner-btn").addEventListener("click", closeDrawer);
@@ -633,7 +639,14 @@
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") { closeDrawer(); closeEventModal(); }
+    if (e.key === "Escape") {
+      closeDrawer();
+      closeEventModal();
+      if (!$("#mobile-nav").hidden) {
+        setMobileMenu(false);
+        $("#mobile-menu-btn").focus();
+      }
+    }
   });
 
   updateReferralCount();

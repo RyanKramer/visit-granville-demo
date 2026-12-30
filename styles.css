@@ -534,3 +534,6 @@ html, body { max-width: 100%; overflow-x: clip; }
 .form-error-summary a { color: #7F1D1D; font-weight: 600; }
 [aria-invalid="true"] { border-color: #B91C1C !important; box-shadow: 0 0 0 2px rgba(185,28,28,0.18); }
 .field-error-msg { color: #991B1B; font-size: 0.82rem; font-weight: 600; margin-top: 0.25rem; display: block; }
+
+/* responsive images */
+.hero-media picture, .story-img-wrap picture { display: block; width: 100%; height: 100%; }
